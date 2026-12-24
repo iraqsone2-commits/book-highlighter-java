@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_app">#0E1015</color>
+    <color name="surface_bar">#161920</color>
+    <color name="surface_card">#161920</color>
+    <color name="surface_sub">#1E222B</color>
+    <color name="border_main">#262B36</color>
+    <color name="border_soft">#2C323E</color>
+    <color name="divider_line">#2E3442</color>
+
+    <color name="text_primary">#F4F5F7</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#949BA8</color>
+
+    <color name="active_bg">#F4F5F7</color>
+    <color name="active_border">#F4F5F7</color>
+    <color name="active_fg">#111318</color>
+
+    <color name="bottom_active_bg">#222732</color>
+    <color name="bottom_active_border">#F4F5F7</color>
+    <color name="bottom_active_fg">#FFFFFF</color>
+
+    <color name="danger_bg">#2A1619</color>
+    <color name="danger_border">#5C2428</color>
+    <color name="danger_fg">#FCA5A5</color>
+
+    <color name="page_badge_bg">#D9111318</color>
+    <color name="page_badge_fg">#F4F5F7</color>
+    <color name="toast_bg">#F2F4F5F7</color>
+    <color name="toast_fg">#111318</color>
+    <color name="progress_track">#262B36</color>
+    <color name="progress_fill">#F4F5F7</color>
+    <color name="overlay_scrim">#99000000</color>
+</resources>
