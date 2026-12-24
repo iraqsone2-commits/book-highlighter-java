@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BookHighlighter" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/active_bg</item>
+        <item name="colorOnPrimary">@color/active_fg</item>
+        <item name="android:windowBackground">@color/bg_app</item>
+        <item name="android:statusBarColor">@color/surface_bar</item>
+        <item name="android:navigationBarColor">@color/surface_bar</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
