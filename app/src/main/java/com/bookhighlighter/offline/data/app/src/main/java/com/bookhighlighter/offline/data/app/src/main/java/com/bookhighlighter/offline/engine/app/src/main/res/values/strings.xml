@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مُظلِّل الكتب</string>
+    <string name="open_btn">فتح</string>
+    <string name="hero_subtitle">قارئ PDF والكتب الإلكترونية أوفلاين بالكامل مع حفظ آخر صفحة تلقائياً</string>
+    <string name="hero_open_btn">فتح كتاب من الجهاز</string>
+    <string name="saved_books_title">الكتب المحفوظة</string>
+    <string name="no_saved_books">لا توجد كتب محفوظة بعد</string>
+    <string name="clear_history">حذف السجل</string>
+    <string name="confirm_clear">تأكيد المسح؟</string>
+    <string name="search_books_hint">ابحث في الكتب المحفوظة...</string>
+    <string name="focus_exit">إظهار الأشرطة</string>
+    <string name="add_note">+ ملاحظة</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="nav_highlight">تظليل</string>
+    <string name="nav_search">بحث</string>
+    <string name="nav_review">مراجعة</string>
+    <string name="nav_crop">الهوامش</string>
+    <string name="nav_ocr">OCR</string>
+    <string name="nav_tools">أدوات</string>
+    <string name="appearance_title">العرض والإضاءة والمظهر</string>
+    <string name="dark_mode_label">الوضع الداكن</string>
+    <string name="night_invert_label">عكس ألوان الصفحة ليلاً</string>
+    <string name="enhance_ink_label">تحسين الحبر للنصوص الباهتة</string>
+    <string name="contrast_label">التباين</string>
+    <string name="warmth_label">الدفء (راحة العين)</string>
+    <string name="paper_tone_label">لون الورقة</string>
+    <string name="tone_auto">تلقائي</string>
+    <string name="tone_white">أبيض</string>
+    <string name="tone_cream">كريمي</string>
+    <string name="tone_aged">عتيق</string>
+    <string name="tone_gray">رمادي</string>
+    <string name="reset_appearance">إعادة ضبط الإضاءة</string>
+    <string name="reading_title">أدوات القراءة والصفحة</string>
+    <string name="jump_to_page">الانتقال إلى صفحة</string>
+    <string name="close_book">إغلاق الكتاب الحالي</string>
+    <string name="loading_book">جارٍ استيراد وفتح الكتاب...</string>
+    <string name="page_note_title">ملاحظة الصفحة</string>
+    <string name="page_note_hint">اكتب ملاحظتك لهذه الصفحة...</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+</resources>
